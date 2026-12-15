@@ -10,7 +10,7 @@ const listaNomes = nomes.join(" - ");
 
 
 
-// indexOf: O metodo pode procurar em elemento dentro de um array e retorna o indice do elemento.
+// indexOf: O metodo pode procurar em elemento dentro de um array e retorna o indice (posição) do elemento.
 
 const posicaoItem = nomes.indexOf("Fulano");
 console.log(posicaoItem);
